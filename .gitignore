@@ -30,3 +30,6 @@ mlflow.db
 .DS_Store
 Thumbs.db
 *.zip
+
+# Assignment submission PDFs are kept outside the repository
+SCSE3040_P*.pdf
